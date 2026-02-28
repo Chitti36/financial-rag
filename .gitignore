@@ -1,0 +1,36 @@
+# Environment — never commit your API key
+.env
+
+# Vectorstore — large binary files, rebuilt locally
+vectorstore/
+
+# Ingested data — rebuilt locally
+data/markdown/
+data/chunks/
+
+# Raw PDFs — user supplies their own
+data/raw_pdfs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
